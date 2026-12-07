@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.2](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.17.1...v0.17.2) - 2026-12-07
+
+### Other
+
+- *(deps)* Update docker.io/postgres Docker tag to v19
+- *(deps)* Update docker.io/redis Docker tag to v8
+- *(deps)* Update langfuse live-test images to v4.94.0
+- *(deps)* Update docker.io/clickhouse/clickhouse-server Docker tag to v26.11.12.3
+- *(deps)* Lock file maintenance
+- *(deps)* Update cgr.dev/chainguard/minio:latest Docker digest to b76ffa2
+
 ## [0.17.1](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.17.0...v0.17.1) - 2026-12-07
 
 ### Other
