@@ -110,7 +110,7 @@ services:
       retries: 30
 
   redis:
-    image: docker.io/redis:7.4.12@sha256:2e3eb11462c4e3759e6972678dd051d150ff54b1e60714b3c33b701260172a90
+    image: docker.io/redis:8.12.1@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96
     command: --requirepass myredissecret --maxmemory-policy noeviction
     healthcheck:
       test: ["CMD", "redis-cli", "-a", "myredissecret", "ping"]
