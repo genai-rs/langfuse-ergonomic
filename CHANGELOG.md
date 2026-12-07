@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.1](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.17.0...v0.17.1) - 2026-12-07
+
+### Other
+
+- *(deps)* bump serde_json to 1.0.157 (RUSTSEC-2026-0649/0650), replace yanked pin-project-lite and sha2
+- *(deps)* Update rust patch updates
+- *(deps)* Update Rust crate sha2 to 0.11.2
+- *(deps)* Update rust patch updates
+- *(deps)* Update pre-1.0 Rust updates
+
 ## [0.17.0](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.16.2...v0.17.0) - 2026-11-19
 
 ### Other
