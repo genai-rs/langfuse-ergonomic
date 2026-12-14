@@ -55,7 +55,7 @@ uuid = { version = "^1.29.3", features = ["v4", "v5", "serde"] }
 # `sync` and `macros` (`select!`) work on any target; the runtime and the timers only natively (below).
 tokio = { version = "^1.54.1", features = ["macros", "sync"] }
 tracing = "^0.1.44"  # For library logging (replacing eprintln!)
-rand = "^0.10.4"
+rand = "^0.10.5"
 # `#[observe]` (feature `macros`): the expansion calls `langfuse_ergonomic::__private`, so the versions are pinned.
 langfuse-ergonomic-macros = { version = "=0.17.2", path = "langfuse-ergonomic-macros", optional = true }
 # The observation context: futures and streams that carry it.
@@ -82,7 +82,7 @@ web-time = "1.1.0"
 # Random v4 ids from `crypto.getRandomValues`.
 uuid = { version = "^1.29.3", features = ["js"] }
 # The retry jitter (`rand`'s thread RNG) seeded from `crypto.getRandomValues`.
-getrandom = { version = "0.4.3", features = ["wasm_js"] }
+getrandom = { version = "0.4.4", features = ["wasm_js"] }
 
 [target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
 tracing-subscriber = { version = "^0.3.23", features = ["env-filter"] }
