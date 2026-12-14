@@ -42,7 +42,7 @@ all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 
 [dependencies]
-langfuse-client-base = { version = "0.26.1", default-features = false }
+langfuse-client-base = { version = "0.27.0", default-features = false }
 # The HTTP stack of langfuse-client-base: a tower service, reqwest by default.
 timvw-rust-runtime = { version = "^0.4.2", default-features = false, features = ["reqwest"] }
 bon = "^3.10.3"

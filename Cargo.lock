@@ -1137,9 +1137,9 @@ dependencies = [
 
 [[package]]
 name = "langfuse-client-base"
-version = "0.26.1"
+version = "0.27.0+langfuse.4.94.0.20261208"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "43f393072edf0eb4803e13e0dc46d3a35b8769d7e013af418fdafaf129472eb7"
+checksum = "d9116a4236e8a8ba16ea6e07fa4ed63ad1c4c158626ae458ebc7e800c898fd36"
 dependencies = [
  "bon",
  "jiff 1.1.1",
