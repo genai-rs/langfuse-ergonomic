@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.4](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.17.3...v0.17.4) - 2026-12-21
+
+### Other
+
+- *(deps)* Update Rust crate trybuild to 1.0.128
+- *(deps)* Update pre-1.0 Rust updates
+
 ## [0.17.3](https://github.com/genai-rs/langfuse-ergonomic/compare/v0.17.2...v0.17.3) - 2026-12-20
 
 ### Other
