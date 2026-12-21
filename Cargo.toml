@@ -90,7 +90,7 @@ dotenvy = "^0.15.7"
 mockito = "^1.7.2"
 anyhow = "^1.0.105"  # Used in examples
 tower = { version = "^0.5.3", features = ["retry", "timeout"] }  # Used in middleware examples
-trybuild = "1.0.127"
+trybuild = "1.0.128"
 opentelemetry_sdk = { version = "0.33.1", default-features = false, features = ["trace", "testing"] }
 futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
 
