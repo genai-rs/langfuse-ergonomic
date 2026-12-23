@@ -45,15 +45,15 @@ rustdoc-args = ["--cfg", "docsrs"]
 langfuse-client-base = { version = "0.28.0", default-features = false }
 # The HTTP stack of langfuse-client-base: a tower service, reqwest by default.
 timvw-rust-runtime = { version = "^0.4.2", default-features = false, features = ["reqwest"] }
-bon = "^3.10.3"
+bon = "^3.11.0"
 serde = { version = "^1.0.229", features = ["derive"] }
 serde_json = "^1.0.157"
 reqwest = { version = "^0.13.5", features = ["json"], default-features = false }
 thiserror = "^2.0.21"
 jiff = { version = "^1.1.1", default-features = false, features = ["std", "serde"] }
-uuid = { version = "^1.29.3", features = ["v4", "v5", "serde"] }
+uuid = { version = "^1.30.0", features = ["v4", "v5", "serde"] }
 # `sync` and `macros` (`select!`) work on any target; the runtime and the timers only natively (below).
-tokio = { version = "^1.54.2", features = ["macros", "sync"] }
+tokio = { version = "^1.55.0", features = ["macros", "sync"] }
 tracing = "^0.1.45"  # For library logging (replacing eprintln!)
 rand = "^0.10.5"
 # `#[observe]` (feature `macros`): the expansion calls `langfuse_ergonomic::__private`, so the versions are pinned.
@@ -71,7 +71,7 @@ opentelemetry = { version = "0.33.1", default-features = false, features = ["tra
 
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
 # The batcher's background task (`tokio::spawn`) and its timers.
-tokio = { version = "^1.54.2", features = ["rt-multi-thread", "time"] }
+tokio = { version = "^1.55.0", features = ["rt-multi-thread", "time"] }
 
 # WebAssembly in a JavaScript host (wasm32-unknown-unknown): the batcher's task runs with `spawn_local`, timers are the
 # host's `setTimeout` and clocks `performance.now()`/`Date.now()` (std's panic there). See docs/webassembly.md.
@@ -80,7 +80,7 @@ wasm-bindgen-futures = "0.4.80"
 gloo-timers = { version = "0.4.1", features = ["futures"] }
 web-time = "1.1.0"
 # Random v4 ids from `crypto.getRandomValues`.
-uuid = { version = "^1.29.3", features = ["js"] }
+uuid = { version = "^1.30.0", features = ["js"] }
 # The retry jitter (`rand`'s thread RNG) seeded from `crypto.getRandomValues`.
 getrandom = { version = "0.4.4", features = ["wasm_js"] }
 
