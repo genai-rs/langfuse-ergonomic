@@ -59,13 +59,13 @@ x-langfuse-depends-on: &langfuse-depends-on
 
 services:
   langfuse-worker:
-    image: docker.io/langfuse/langfuse-worker:4.94.0@sha256:32b94b87c99ad51375e5dddf15c57f572e3d8a59aa602c63e68158c014caad8d
+    image: docker.io/langfuse/langfuse-worker:4.105.0@sha256:7f25047285bf1dc7f3e76bcf58cf96f8875543499595a4440819983f0d09823a
     depends_on: *langfuse-depends-on
     environment:
       <<: *langfuse-env
 
   langfuse-web:
-    image: docker.io/langfuse/langfuse:4.94.0@sha256:6a08d0f90e11e05149197117602735d9aaa98c30eeeb445bc1844538f499aa67
+    image: docker.io/langfuse/langfuse:4.105.0@sha256:e624f3c74093c8c3824adae1e2aca9e671f4a570fd77a514b83702ae8322a2b7
     depends_on: *langfuse-depends-on
     ports:
       - 127.0.0.1:${LANGFUSE_PORT:-3000}:3000
