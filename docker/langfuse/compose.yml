@@ -83,7 +83,7 @@ services:
       LANGFUSE_INIT_USER_PASSWORD: live-test-password
 
   clickhouse:
-    image: docker.io/clickhouse/clickhouse-server:26.11.12.3@sha256:4b3b8a569058c6413d7669037d959e8199d5524e290302d2968f96b33f954afb
+    image: docker.io/clickhouse/clickhouse-server:26.12.15.4@sha256:bc028de4d3458a6ccf9c244d79fd9fa848a28b7108294ebef60033c5f46c9e68
     user: "101:101"
     environment:
       CLICKHOUSE_DB: default
